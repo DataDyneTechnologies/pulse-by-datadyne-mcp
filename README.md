@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/logo.png" alt="PULSE by DataDyne MCP" width="96"></p>
+<p align="center"><img src="assets/logo.png" alt="PULSE by DataDyne" width="96"></p>
 
-# PULSE by DataDyne MCP
+# PULSE by DataDyne
 
 Connect **Claude** or **ChatGPT** to your **Tekmetric** or **Shop-Ware** auto repair shop. Ask how the shop is doing today, pull any KPI for any period, find repair orders that lost money, and look up customers, vehicles and appointments, in plain English.
 
@@ -10,13 +10,13 @@ Connect **Claude** or **ChatGPT** to your **Tekmetric** or **Shop-Ware** auto re
 - **Hosted:** nothing to install at the shop.
 - **Official MCP Registry:** `io.github.datadynedev/pulse-mcp`
 
-[![PULSE by DataDyne MCP connector](https://glama.ai/mcp/connectors/io.github.datadynedev/pulse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.datadynedev/pulse-mcp)
+[![PULSE by DataDyne connector](https://glama.ai/mcp/connectors/io.github.datadynedev/pulse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.datadynedev/pulse-mcp)
 
-> This repository holds the public documentation and registry metadata for the hosted PULSE by DataDyne MCP server. The server itself is operated by DataDyne Technologies.
+> This repository holds the public documentation and registry metadata for the hosted PULSE by DataDyne server. The server itself is operated by DataDyne Technologies.
 
 ## Get access
 
-PULSE by DataDyne MCP works with shops on Tekmetric or Shop-Ware that are connected to PULSE.
+PULSE by DataDyne works with shops on Tekmetric or Shop-Ware that are connected to PULSE.
 
 1. **Let's Talk Shop** at [datadyne.dev/lets-talk-shop](https://www.datadyne.dev/lets-talk-shop/) and pick Claude, ChatGPT or both. We set up your PULSE account and connect your shop.
 2. **Sign in** at [pulse.datadyne.dev](https://pulse.datadyne.dev/) once your subscription is active.
@@ -24,7 +24,7 @@ PULSE by DataDyne MCP works with shops on Tekmetric or Shop-Ware that are connec
 
 ## Connect Claude
 
-Open [PULSE by DataDyne MCP in Claude's connector directory](https://claude.ai/directory/pulse-datadyne) and click **Connect**. Sign in to PULSE, pick your shops and click **Allow**.
+Open [PULSE by DataDyne in Claude's connector directory](https://claude.ai/directory/pulse-datadyne) and click **Connect**. Sign in to PULSE, pick your shops and click **Allow**.
 
 If your Claude organization only allows its own connectors, add a custom connector instead: **Settings, Connectors, Add custom connector**, URL `https://mcp.datadyne.dev/mcp`.
 
@@ -33,9 +33,9 @@ Requires a paid Claude plan (Pro, Max, Team or Enterprise).
 ## Connect ChatGPT
 
 1. In ChatGPT open **Plugins** in the sidebar, click **Add**, then **Add custom MCP server**.
-2. Name: `PULSE by DataDyne MCP`. Connection: **Server URL** `https://mcp.datadyne.dev/mcp`. Authentication: **OAuth**.
+2. Name: `PULSE by DataDyne`. Connection: **Server URL** `https://mcp.datadyne.dev/mcp`. Authentication: **OAuth**.
 3. Tick **I understand and want to continue** and click **Create as a plugin**. Sign in to PULSE, pick your shops and click **Allow**.
-4. In a chat, click **+** and pick PULSE by DataDyne MCP.
+4. In a chat, click **+** and pick PULSE by DataDyne.
 
 Requires a paid ChatGPT plan (Plus, Pro, Business or Enterprise). On Business or Enterprise a workspace admin may need to allow custom MCP servers.
 
