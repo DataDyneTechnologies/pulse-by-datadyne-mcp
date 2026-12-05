@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Ask Claude or ChatGPT about your Tekmetric or Shop-Ware auto repair shop: KPIs, ROs, customers.",
+  "name": "io.github.datadynedev/pulse-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.datadyne.dev/mcp"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/DataDyneTechnologies/pulse-mcp"
+  },
+  "title": "PULSE by DataDyne MCP",
+  "version": "1.1.0",
+  "websiteUrl": "https://www.datadyne.dev/mcp/",
+  "icons": [
+    {
+      "src": "https://www.datadyne.dev/images/logos/pulse-mcp-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}
