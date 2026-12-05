@@ -10,10 +10,10 @@
   ],
   "repository": {
     "source": "github",
-    "url": "https://github.com/DataDyneTechnologies/pulse-mcp"
+    "url": "https://github.com/DataDyneTechnologies/pulse-by-datadyne-mcp"
   },
   "title": "PULSE by DataDyne MCP",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://www.datadyne.dev/mcp/",
   "icons": [
     {
