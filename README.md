@@ -62,6 +62,20 @@ Any client that supports remote MCP servers with OAuth can connect to `https://m
 - "What appointments do we have this week?"
 - "Find the customer with phone number ending 4821 and show their vehicles."
 
+## Saved prompts
+
+One-click routines in your assistant's prompt menu. Each one just runs the read-only tools below in the right order.
+
+| Prompt | What you get |
+| --- | --- |
+| Morning huddle | Yesterday's numbers, month to date, what's in the bays and today's appointments, with talking points |
+| End of day wrap-up | Today's sales, car count and ARO, invoices that lost money today, and what carries over |
+| Weekly KPI review | This week against last week, with the biggest moves |
+| Month-end review | KPIs against the prior month, the worst invoices, and wins, problems and actions |
+| Find money leaks | Invoices under a margin floor, worst first, and the pattern behind them |
+| What's in the shop | Every open repair order grouped by status, with anything that looks stuck |
+| Customer lookup | Find a customer by name, phone or email and show their vehicles |
+
 ## Tools
 
 All tools are read-only. Pass `shop_name` when a connection covers more than one shop.
